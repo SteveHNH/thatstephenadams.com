@@ -13,7 +13,6 @@ movie:
   rating: 4.5
   stars: "★★★★★"
   poster: "https://image.tmdb.org/t/p/w600_and_h900_face/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg"
-  letterboxd_url: "https://letterboxd.com/stevehnh/film/supergirl/"
   letterboxd_url: "https://letterboxd.com/stevehnh/film/avengers-doomsday"
   watched_date: "2026-26-06"
 
